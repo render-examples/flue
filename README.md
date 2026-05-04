@@ -1,7 +1,6 @@
 # Flue agents on Render
 
-A production-ready template for deploying [Flue](https://www.flueframework.com/) agents to [Render](https://render.com). Flue is the agent harness framework — a runtime-agnostic TypeScript framework for building headless, programmable agents the way you build with Claude Code or Codex.
-
+A [Render](https://render.com) template for hosting [Flue](https://www.flueframework.com/) agents as webhook endpoints. Each TypeScript file in .flue/agents/ becomes a POST /agents/<name>/<id> route on a single Node.js web service, with built-in streaming, structured outputs, and session continuity.
 This template ships two webhook-triggered agents, a single `render.yaml` Blueprint, and the Node.js build target so the entire stack deploys as one Render web service.
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy-template/api/github/start?template_repo=flue)
