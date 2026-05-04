@@ -4,7 +4,7 @@ A production-ready template for deploying [Flue](https://www.flueframework.com/)
 
 This template ships two webhook-triggered agents, a single `render.yaml` Blueprint, and the Node.js build target so the entire stack deploys as one Render web service.
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://dashboard.render.com/blueprint/new?repo=https://github.com/render-examples/flue)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy-template/api/github/start?template_repo=flue)
 
 ## What's included
 
