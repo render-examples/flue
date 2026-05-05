@@ -6,7 +6,7 @@ services:
   - type: web
     name: flue-agents
     runtime: node
-    plan: free
+    plan: starter
     buildCommand: npm ci && npx flue build --target node
     startCommand: node dist/server.mjs
     healthCheckPath: /health
